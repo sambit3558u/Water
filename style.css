@@ -1,0 +1,81 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-size: 16px;
+    font-family: "lato", sans-serif;
+    font-weight: 400;
+    line-height: 1.8em;
+    color: #666;
+}
+
+.wimg1 {
+    background-image: url(Img/Img1.jpg);
+    min-height: 100%;
+    background-size: auto;
+}
+
+.wimg1,.wimg2,.wimg3,.wimg4 {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.wtext{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    font-size: 50px;
+    letter-spacing: 27px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+.textbg{
+    color: #fff;
+    padding: 20px;
+    background-color: none;
+    word-spacing: 0%;
+
+}
+.sec{
+    padding: 50px 80px;
+    text-align: center;
+
+}
+.sec_light{
+    background-color:#f4f4f4;
+    color: #666;
+}
+.wimg2 {
+    background-image: url(Img/img2.jpg);
+    min-height: 100%;
+    background-size: auto;
+}
+.wimg3 {
+    background-image: url(Img/img3.jpg);
+    min-height: 100%;
+    background-size: auto;
+}
+.wimg4 {
+    background-image: url(Img/img4.jpg);
+    min-height: 100%;
+    background-size: auto;
+}
+.button{
+display: flex;
+justify-content: center;
+padding: 8px;
+}
+a{
+    text-decoration: none;
+    background: rgb(10, 190, 10);
+    color: #fff;
+    padding:7px 5px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 100ms ease-in;
+}
+a:hover{
+    background-color: rgb(110, 185, 185);
+    transition: 100ms ease-out;
+}
